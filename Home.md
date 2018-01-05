@@ -5,3 +5,10 @@ Deep Learning for NLP
 * Image to Text Mappings - Generating a caption for an input image
 * Machine Translation - Translating a paragraph of text to another language
 * Speech Recognition - Having computers recognize spoken words
+
+Other tasks:
+* Colorization of Black and White Images.
+* Adding Sounds To Silent Movies.
+* Automatic Handwriting Generation.
+* Character Text Generation.
+* Automatic Game Playing.
